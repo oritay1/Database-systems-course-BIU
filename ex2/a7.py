@@ -81,7 +81,7 @@ if __name__ == '__main__':
         # DELETE FROM ai_model
         # WHERE model_name='BarGPT-1'
         # """,
-        # Explanation: We got an error. nothing happend to project 3. That is because model_id in usage table is defined with ON DELETE RESTRICT so deletion is blocked
+        # Explanation: We got an error. nothing happend to project 3. That is because model_id in usage table is defined with ON DELETE RESTRICT so deletion is blocked and the entire command is blocked
 
         # (h) Update: customer_id of 'Yam Bank' from 3 to 30
         # """

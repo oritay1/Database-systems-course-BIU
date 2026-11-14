@@ -85,7 +85,6 @@ if __name__ == '__main__':
         FOREIGN KEY (customer_id) REFERENCES customer(customer_id) ON DELETE CASCADE,
         FOREIGN KEY (dept_id) REFERENCES department(dept_id) ON DELETE RESTRICT ON UPDATE CASCADE,
         FOREIGN KEY (model_id) REFERENCES ai_model(model_id) ON DELETE SET NULL,
-        -- end_date involves two columns, so the CHECK must be a table-level constraint
         CHECK (end_date IS NULL OR end_date >= start_date)
         )
         """,

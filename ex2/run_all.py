@@ -23,7 +23,7 @@ for n in range(1, last + 1):
     if not f.exists():
         print(f"a{n}.py not found - stopping")
         break
-    print(f"===== a{n}.py =====")
+    print(f"===== a{n}.py =====", flush=True)
     r = subprocess.run([sys.executable, str(f)], cwd=HERE)
     if r.returncode != 0:
         print(f"\n!!! a{n}.py FAILED - fix it before continuing")

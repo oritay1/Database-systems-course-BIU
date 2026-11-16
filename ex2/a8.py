@@ -9,17 +9,18 @@ if __name__ == '__main__':
     )
     cursor = mydb.cursor()
     statements = [
-        # (a) create the view ongoing_projects
+        # (a) create the table ongoing_projects
         """
-        CREATE VIEW ongoing_projects AS
+        CREATE VIEW ongoing_projects AS (
         SELECT p.project_id, p.project_name, c.company_name, d.name AS department
         FROM project p, customer c, department d
         WHERE p.customer_id = c.customer_id
         AND p.dept_id = d.dept_id
         AND p.end_date IS NULL
+        )
         """,
 
-        # (b) select all the rows of the view
+        # (b) show the view
         """
         SELECT *
         FROM ongoing_projects

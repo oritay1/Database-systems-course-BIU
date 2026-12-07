@@ -1,0 +1,20 @@
+Q1 final normalized relations: R1(B,C), R3(A,B), R4(A,D,E)
+Q1 minimal keys: R:{A,D}. R1:{B}. R3:{A}. R4:{A,D}.
+Q2 final normalized relations: R1(A,B), R3(E,F), R5(C,D), R6(C,A,E)
+Q2 minimal keys: R:{A,C}. R1:{A}. R3:{E}. R5:{C}. R6:{A,C}.
+Q3 final normalized relations: R1(A,B), R3(E,A), R5(E,C), R6(E,D)
+Q3 minimal keys: R:{A,D},{C,D},{D,E}. R1:{A}. R3:{E}. R5:{E}. R6:{D,E}.
+Q4 final normalized relations: R1(E,B), R3(D,E), R5(C,F), R6(C,A,D)
+Q4 minimal keys: R:{A,B},{A,D},{A,E}. R1:{E}. R3:{D}. R5:{C}. R6:{A,D}.
+Q5 final normalized relations: R1(E,A), R3(C,D,E), R5(C,F,G), R6(C,F,B)
+Q5 minimal keys: R:{A,B,F},{B,C,F},{B,E,F}. R1:{E}. R3:{C}. R5:{C,F}. R6:{B,C,F}.
+Q6 final normalized relations: R4(A,F), R5(C,D), R6(A,B,C), R7(G,E), R8(G,F)
+Q6 minimal keys: R:{A,G},{C,G},{D,G},{F,G}. R4:{F}. R5:{C}. R6:{A}. R7:{G}. R8:{F,G}.
+Q7 final normalized relations: R2(E,D,G), R3(F,B), R5(A,F,C), R6(F,E,A)
+Q7 minimal keys: R:{C,D,G},{D,E,G},{A,B,D,G},{A,D,F,G}. R2:{D,E,G}. R3:{F}. R5:{A,F}. R6:{E}.
+Q8 final normalized relations: R3(E,C,F), R5(D,E), R7(D,C,A), R8(D,C,B), R9(G,B), R10(G,A)
+Q8 minimal keys: R:{A,G},{F,G},{C,D,G},{C,E,G}. R3:{E,C}. R5:{D}. R7:{D,C}. R8:{D,C,B}. R9:{G}. R10:{G,A}.
+Q9 final normalized relations: R3(A,B,C), R4(A,E,F), R5(H,D), R6(H,E,G)
+Q9 minimal keys: R:{E,G},{A,D,G},{A,F,G},{A,G,H},{B,D,G},{B,F,G},{B,G,H},{C,D,G},{C,F,G},{C,G,H}. R3:{A}. R4:{E}. R5:{H}. R6:{E,G}.
+Q10 final normalized relations: R5(D,E), R6(D,A,B,C), R7(H,B), R8(H,A,G), R9(F,I), R10(F,G)
+Q10 minimal keys: R:{F,G},{G,I},{E,F},{D,F},{A,B,F},{A,F,H},{C,E,I},{C,D,I},{A,B,I},{A,H,I}. R5:{D}. R6:{A,B}. R7:{H}. R8:{G}. R9:{F}. R10:{F,G}.

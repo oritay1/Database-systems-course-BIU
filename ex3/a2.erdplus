@@ -13,7 +13,7 @@
           "label": "ClusterUser",
           "type": "Supertype",
           "isConnectable": false,
-          "isSelected": true,
+          "isSelected": false,
           "totalSpecialization": true
         },
         "measured": {
@@ -42,7 +42,8 @@
         "measured": {
           "width": 100,
           "height": 50
-        }
+        },
+        "selected": false
       },
       {
         "id": "5425aea2-037d-411d-b57c-513c54a0679c",
@@ -520,12 +521,12 @@
           "label": "MemberOf",
           "sourceEntityDetails": {
             "id": "ddb7e4cf-a075-498c-9db3-c5112be2b998",
-            "maxCardinality": "Many"
+            "maxCardinality": "One",
+            "minCardinality": "Mandatory"
           },
           "targetEntityDetails": {
             "id": "112fb4e0-fd07-406b-96a3-f60963af3c15",
-            "minCardinality": "Mandatory",
-            "maxCardinality": "One"
+            "maxCardinality": "Many"
           },
           "isSelected": false,
           "isConnectable": true
@@ -548,11 +549,11 @@
           "label": "Heads",
           "sourceEntityDetails": {
             "id": "112fb4e0-fd07-406b-96a3-f60963af3c15",
-            "maxCardinality": "One"
+            "maxCardinality": "One",
+            "minCardinality": "Mandatory"
           },
           "targetEntityDetails": {
             "id": "69a50b5c-e8df-43dd-ba2a-db33cf09e2da",
-            "minCardinality": "Mandatory",
             "maxCardinality": "One"
           },
           "isSelected": false,
@@ -576,12 +577,12 @@
           "label": "Hosts",
           "sourceEntityDetails": {
             "id": "86724483-1690-4f43-a88e-78bb3fbf6c51",
-            "maxCardinality": "Many"
+            "maxCardinality": "One",
+            "minCardinality": "Mandatory"
           },
           "targetEntityDetails": {
             "id": "b5b3f348-79ec-49fe-b3b1-dc0ac28fdcee",
-            "minCardinality": "Mandatory",
-            "maxCardinality": "One"
+            "maxCardinality": "Many"
           },
           "isSelected": false,
           "isIdentifying": true,
@@ -604,12 +605,12 @@
           "label": "Submits",
           "sourceEntityDetails": {
             "id": "837e9cc6-faef-4946-9b7a-cc61c64adb8f",
-            "maxCardinality": "Many"
+            "maxCardinality": "One",
+            "minCardinality": "Mandatory"
           },
           "targetEntityDetails": {
             "id": "ebc56af2-437b-4ed0-9d78-885eb5860db5",
-            "minCardinality": "Mandatory",
-            "maxCardinality": "One"
+            "maxCardinality": "Many"
           },
           "isSelected": false,
           "isConnectable": true
@@ -632,11 +633,11 @@
           "label": "ChargedTo",
           "sourceEntityDetails": {
             "id": "837e9cc6-faef-4946-9b7a-cc61c64adb8f",
-            "maxCardinality": "Many"
+            "maxCardinality": "One"
           },
           "targetEntityDetails": {
             "id": "112fb4e0-fd07-406b-96a3-f60963af3c15",
-            "maxCardinality": "One"
+            "maxCardinality": "Many"
           },
           "isSelected": false,
           "isConnectable": true
@@ -665,14 +666,14 @@
             "id": "837e9cc6-faef-4946-9b7a-cc61c64adb8f",
             "maxCardinality": "Many"
           },
-          "isSelected": false,
+          "isSelected": true,
           "isConnectable": true
         },
         "measured": {
           "width": 100,
           "height": 50
         },
-        "selected": false,
+        "selected": true,
         "dragging": false
       },
       {
@@ -836,7 +837,8 @@
         "target": "ddb7e4cf-a075-498c-9db3-c5112be2b998",
         "data": {
           "id": "3816ddab-1996-403d-a9bb-c0cc4f891074->ddb7e4cf-a075-498c-9db3-c5112be2b998",
-          "maxCardinality": "Many"
+          "maxCardinality": "One",
+          "minCardinality": "Mandatory"
         }
       },
       {
@@ -846,8 +848,7 @@
         "target": "112fb4e0-fd07-406b-96a3-f60963af3c15",
         "data": {
           "id": "3816ddab-1996-403d-a9bb-c0cc4f891074->112fb4e0-fd07-406b-96a3-f60963af3c15",
-          "minCardinality": "Mandatory",
-          "maxCardinality": "One"
+          "maxCardinality": "Many"
         }
       },
       {
@@ -857,7 +858,8 @@
         "target": "112fb4e0-fd07-406b-96a3-f60963af3c15",
         "data": {
           "id": "b808ad4a-74e6-4864-8350-4e9d2946ec6e->112fb4e0-fd07-406b-96a3-f60963af3c15",
-          "maxCardinality": "One"
+          "maxCardinality": "One",
+          "minCardinality": "Mandatory"
         }
       },
       {
@@ -867,7 +869,6 @@
         "target": "69a50b5c-e8df-43dd-ba2a-db33cf09e2da",
         "data": {
           "id": "b808ad4a-74e6-4864-8350-4e9d2946ec6e->69a50b5c-e8df-43dd-ba2a-db33cf09e2da",
-          "minCardinality": "Mandatory",
           "maxCardinality": "One"
         }
       },
@@ -878,7 +879,8 @@
         "target": "86724483-1690-4f43-a88e-78bb3fbf6c51",
         "data": {
           "id": "f10febc8-d2c4-42ef-b733-f3c1e75fcb56->86724483-1690-4f43-a88e-78bb3fbf6c51",
-          "maxCardinality": "Many"
+          "maxCardinality": "One",
+          "minCardinality": "Mandatory"
         }
       },
       {
@@ -888,8 +890,7 @@
         "target": "b5b3f348-79ec-49fe-b3b1-dc0ac28fdcee",
         "data": {
           "id": "f10febc8-d2c4-42ef-b733-f3c1e75fcb56->b5b3f348-79ec-49fe-b3b1-dc0ac28fdcee",
-          "minCardinality": "Mandatory",
-          "maxCardinality": "One"
+          "maxCardinality": "Many"
         }
       },
       {
@@ -899,7 +900,8 @@
         "target": "837e9cc6-faef-4946-9b7a-cc61c64adb8f",
         "data": {
           "id": "08a51d46-a90f-4d9c-b1a4-40b07ab40823->837e9cc6-faef-4946-9b7a-cc61c64adb8f",
-          "maxCardinality": "Many"
+          "maxCardinality": "One",
+          "minCardinality": "Mandatory"
         }
       },
       {
@@ -909,8 +911,7 @@
         "target": "ebc56af2-437b-4ed0-9d78-885eb5860db5",
         "data": {
           "id": "08a51d46-a90f-4d9c-b1a4-40b07ab40823->ebc56af2-437b-4ed0-9d78-885eb5860db5",
-          "minCardinality": "Mandatory",
-          "maxCardinality": "One"
+          "maxCardinality": "Many"
         }
       },
       {
@@ -920,7 +921,7 @@
         "target": "837e9cc6-faef-4946-9b7a-cc61c64adb8f",
         "data": {
           "id": "a6ba60ca-b887-4cd1-a805-c84f5ba2766d->837e9cc6-faef-4946-9b7a-cc61c64adb8f",
-          "maxCardinality": "Many"
+          "maxCardinality": "One"
         }
       },
       {
@@ -930,7 +931,7 @@
         "target": "112fb4e0-fd07-406b-96a3-f60963af3c15",
         "data": {
           "id": "a6ba60ca-b887-4cd1-a805-c84f5ba2766d->112fb4e0-fd07-406b-96a3-f60963af3c15",
-          "maxCardinality": "One"
+          "maxCardinality": "Many"
         }
       },
       {
@@ -961,18 +962,18 @@
       }
     ],
     "viewport": {
-      "x": 22.227711967383925,
-      "y": -11.67250856767373,
-      "zoom": 0.9091400524373537
+      "x": 0.5,
+      "y": -19.25378797541248,
+      "zoom": 1
     }
   },
-  "name": "a2",
+  "name": "a2 (1)",
   "folder": {
     "name": "Diagrams",
     "folderType": 1,
     "depth": 0,
     "id": 515395
   },
-  "id": 764383,
-  "updatedAtTimestamp": 1796507027
+  "id": 784389,
+  "updatedAtTimestamp": 1797678303
 }
